@@ -1,0 +1,28 @@
+90 DAYS  TARGET
+
+01-MS EXCEL 3days
+02-Power BI 3days
+03-Tableau  2days
+04-Maths for DataScience 8days
+05-Statistics for data science 8days
+06-REVISION- 5DAYS
+07-Python-12days
+8-DATA Visualization 3days
+9-DATA processing  3 days
+10-EDA in python  4days
+11-data gathering 2days
+12 REVISION   3days
+13-Machine learning 6days
+14-Deep Learning 15days
+15-REVISION 7days
+16-SQL 2days
+17-MARKDOWN and Scientific writing 2days
+18-R 2days
+19-Revision 5days
+20-projects 3weeks
+
+
+
+links
+roadmap : https://codanics.com/roadmap/
+any question and queries : https://www.youtube.com/@campusx-official/playlists
